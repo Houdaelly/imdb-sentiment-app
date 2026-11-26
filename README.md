@@ -19,20 +19,6 @@ with a Streamlit web app.
 ## Dataset
 IMDB Dataset of 50K Movie Reviews (not included, download it from Kaggle).
 
-## Run the app
-```bash
-python -m venv venv
-venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## Files
-- `sentiment_analysis.ipynb`: EDA, cleaning, training, baseline, tuning
-- `preprocess.py`: text cleaning used by the app
-- `app.py`: Streamlit interface
-- `sentiment_model.joblib`: trained TF-IDF + Logistic Regression pipeline
-
 ## Authors
 - Nourelhouda Kherbachi
 - Ikram Graichi
