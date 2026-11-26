@@ -1,4 +1,5 @@
 import re
+import nltk
 from nltk.corpus import stopwords
 from nltk.stem import WordNetLemmatizer
 
@@ -9,6 +10,9 @@ keep_words = {
     "most", "more", "few", "just", "so"
 }
 
+for pkg in ["stopwords", "wordnet", "omw-1.4"]:
+    nltk.download(pkg, quiet=True)
+    
 stop_words = set(stopwords.words("english")) - negations - keep_words
 
 lemmatizer = WordNetLemmatizer()
