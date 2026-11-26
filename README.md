@@ -1,5 +1,8 @@
 # 🎬 CineMood: IMDB Review Sentiment Classifier
 
+## 🚀 Live Demo
+[Try the app here](https://imdb-sentiment-app-ruvsrhb9xbb4qfn95ifx9j.streamlit.app/)
+
 Binary sentiment classification (positive / negative) on 50,000 IMDB movie reviews,
 with a Streamlit web app.
 
